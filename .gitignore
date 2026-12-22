@@ -1,0 +1,9 @@
+node_modules
+dist
+.env
+clinic.db
+clinic.db-shm
+clinic.db-wal
+.DS_Store
+
+backups/
